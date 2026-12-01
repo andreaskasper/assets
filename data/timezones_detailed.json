@@ -267,8 +267,8 @@
     ],
     "utcOffset": "+00:00",
     "utcOffsetMinutes": 0,
-    "dstOffset": "+01:00",
-    "dstOffsetMinutes": 60,
+    "dstOffset": "+00:00",
+    "dstOffsetMinutes": 0,
     "usesDst": true,
     "abbreviations": [
       "+00",
@@ -409,8 +409,8 @@
     ],
     "utcOffset": "+00:00",
     "utcOffsetMinutes": 0,
-    "dstOffset": "+01:00",
-    "dstOffsetMinutes": 60,
+    "dstOffset": "+00:00",
+    "dstOffsetMinutes": 0,
     "usesDst": true,
     "abbreviations": [
       "+00",
@@ -6599,10 +6599,10 @@
     "countries": [
       "IRL"
     ],
-    "utcOffset": "+00:00",
-    "utcOffsetMinutes": 0,
-    "dstOffset": "+01:00",
-    "dstOffsetMinutes": 60,
+    "utcOffset": "+01:00",
+    "utcOffsetMinutes": 60,
+    "dstOffset": "+00:00",
+    "dstOffsetMinutes": 0,
     "usesDst": true,
     "abbreviations": [
       "GMT",

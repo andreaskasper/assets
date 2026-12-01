@@ -561,8 +561,8 @@
         "startOfWeek": "monday",
         "capitalInfo": {
             "latlng": [
-                -8.8383,
-                13.2344
+                -8.815,
+                13.23
             ]
         },
         "car": {
@@ -731,8 +731,8 @@
         "flag": "🇦🇮",
         "currencyFormer": [],
         "unMember": false,
-        "population": 19079,
-        "populationAsOf": "2023-01-01",
+        "population": 16293,
+        "populationAsOf": "2025-01-01",
         "continents": [
             "North America"
         ],
@@ -5971,8 +5971,8 @@
         "flag": "🇧🇲",
         "currencyFormer": [],
         "unMember": false,
-        "population": 65024,
-        "populationAsOf": "2013-01-01",
+        "population": 63179,
+        "populationAsOf": "2024-01-01",
         "continents": [
             "North America"
         ],
@@ -7736,8 +7736,8 @@
         "flag": "🇨🇦",
         "currencyFormer": [],
         "unMember": true,
-        "population": 40000000,
-        "populationAsOf": "2023-06-16",
+        "population": 41798407,
+        "populationAsOf": "2026-07-01",
         "continents": [
             "North America"
         ],
@@ -14492,8 +14492,8 @@
         "startOfWeek": "monday",
         "capitalInfo": {
             "latlng": [
-                -18.1333,
-                178.4333
+                -18.1267,
+                178.44
             ]
         },
         "car": {
@@ -14664,8 +14664,8 @@
         "flag": "🇫🇰",
         "currencyFormer": [],
         "unMember": false,
-        "population": 4550,
-        "populationAsOf": "2018-01-01",
+        "population": 3662,
+        "populationAsOf": "2021-01-01",
         "continents": [
             "South America"
         ],
@@ -16396,8 +16396,8 @@
         "flag": "🇬🇮",
         "currencyFormer": [],
         "unMember": false,
-        "population": 34003,
-        "populationAsOf": "2020-01-01",
+        "population": 37936,
+        "populationAsOf": "2026-08-01",
         "continents": [
             "Europe"
         ],
@@ -16412,7 +16412,9 @@
             ]
         },
         "car": {
-            "signs": [],
+            "signs": [
+                "G"
+            ],
             "side": "right"
         },
         "postalCode": {
@@ -22779,7 +22781,7 @@
             "side": "right"
         },
         "postalCode": {
-            "pattern": "^\\d{6}$",
+            "pattern": "^[A-Z]\\d{2}[A-Z0-9]{4}|\\d{6}$",
             "example": "040900"
         },
         "flags": {
@@ -31803,8 +31805,8 @@
             "side": "right"
         },
         "postalCode": {
-            "pattern": "^\\d{6}$",
-            "example": "930283"
+            "pattern": "^[A-Z]{2}[ -]?(?:0[1-9]|[1-9]\\d)[ -]?[A-Z\\d]{3}[ -]?[A-Z]{2}[ -]?(?:0[1-9]|[1-9]\\d)|\\d{6}$",
+            "example": "FC 02 A09 DB 09"
         },
         "flags": {
             "png": "https://flagcdn.com/w320/ng.png",
@@ -46085,7 +46087,7 @@
         "flag": "🇻🇦",
         "currencyFormer": [],
         "unMember": true,
-        "population": 882,
+        "population": 949,
         "populationAsOf": "2024-12-31",
         "continents": [
             "Europe"
